@@ -1,4 +1,4 @@
-Welcome to the PROJECT ROSA wiki. And before you ask - yes, giving fancy pretentious codenames to my projects helps me stay excited about them. That's why.
+Welcome to the PROJECT ROSEVOMIT wiki. And before you ask - yes, giving fancy pretentious codenames to my projects helps me stay excited about them. That's why.
 
 # General Roadmap
 My personal goal is to implement the the following features by the beginning of May 2019.
