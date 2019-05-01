@@ -1,24 +1,11 @@
 Welcome to the ROSEVOMIT wiki. And before you ask - yes, giving fancy pretentious codenames to my projects helps me stay excited about them. That's why.
 
 # General Roadmap
-My personal goal is to implement the the following features by the beginning of May 2019.
+A better roadmap is in progress. In the meantime...
 
-## Immediate-goal features
-Covering the most basic functionality, this would be... v0.0.1? v0.0.0-alpha? 
-* Ability to randomly select a name from a text file.
-* A [model–view–controller (MVC)](https://en.wikipedia.org/wiki/Model-view-controller) software architecture (or something vaguely suggestive of it).
+## Features under consideration
+These still cover things that I view as core-level functionality.
 
-# The next few months
-In addition to the following features, I will also keep improving my competency with GitHub's core features. Hell, I might even live dangerously and stop using the GitHub Desktop GUI. Additionally, I'll improve my workflow in Python and start to dip my toe into other languages (_I'm looking at you, C#_). 
-
-## Short-term features
-Once these are implemented, I'll feel comfortable saying we've hit v0.1.
-* Ability to generate multiple names at once
-* Ability to generate first and last names together
-* Ability to differentiate between male, female, and unisex name lists.
-
-## Mid-term features
-These will be targeted for release in v0.2 onward. They still cover things that I view as core-level functionality. 
 * Ability to save names and view saved names.
 * Ability to consider "weighted" name lists, like in the [US census data](https://github.com/AlexLemna/npc-name-generator/tree/master/Data/1990%20US%20Census).
 * Ability to differentiate between cultural name lists.
